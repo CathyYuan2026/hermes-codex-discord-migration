@@ -7,7 +7,15 @@ Presented by OSA CPA Professional Corporation.
 In December 2026, we successfully migrated a customized
 Hermes AI agent from an old Windows laptop to a new one,
 using WSL2 and Ubuntu 24.04.
+## Video Tutorial
 
+Watch our 3-minute video explaining the complete migration process.
+
+- [Watch or download the migration video](./Hermes_Codex_Discord_Migration.mp4)
+- [Download English subtitles](./Hermes_Migration_English_Subtitles.srt)
+
+The video demonstrates a real-world migration, including
+backup, restoration, testing and the final Discord switch.
 ## Migration Objectives
 
 - Preserve Hermes memories and conversation history
