@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:07,655
+When I moved to a new laptop, I wanted to keep my AI agent, its memory,
+custom skills, and business projects.
+
+2
+00:00:08,105 --> 00:00:14,035
+This is how we migrated Hermes, OpenAI Codex, and Discord without starting
+again from scratch.
+
+3
+00:00:14,485 --> 00:00:23,070
+First, inspect the existing setup. Our Hermes runtime was linked to a
+customized project folder, and its source code had local changes.
+
+4
+00:00:23,520 --> 00:00:32,250
+A complete W S L migration made more sense than a fresh install. We kept
+the Linux username, even though the Windows username changed.
+
+5
+00:00:32,700 --> 00:00:41,675
+On the old laptop, stop the Discord gateway, close active work, and shut
+down W S L. Export the distribution to a secure drive.
+
+6
+00:00:42,125 --> 00:00:50,050
+The export was twelve point eight six gigabytes. We immediately restarted
+the original gateway, while preparing the new laptop.
+
+7
+00:00:50,500 --> 00:00:56,180
+A FAT thirty two USB drive cannot hold a file this large. We used ex FAT
+instead.
+
+8
+00:00:56,630 --> 00:01:08,530
+Calculate the SHA two fifty six checksum on both computers. Only proceed if
+they match. Keep the export encrypted or physically secure because it can
+contain credentials and confidential data.
+
+9
+00:01:08,980 --> 00:01:16,335
+On the new laptop, check that W S L two is available. Import the archive
+into a dedicated Windows folder.
+
+10
+00:01:16,785 --> 00:01:23,430
+The complete Linux environment is restored, including installed
+applications and the original home directory.
+
+11
+00:01:23,880 --> 00:01:32,285
+Our imported environment had both a login startup script and a user
+service. Starting it normally could have connected a second Discord
+gateway.
+
+12
+00:01:32,735 --> 00:01:42,555
+We kept the new laptop offline, disabled both startup methods, set the
+original Linux user, and checked that no gateway was running before
+reconnecting.
+
+13
+00:01:43,005 --> 00:01:50,650
+Next, test Codex and Hermes on the new laptop without starting the Discord
+gateway. Both answered successfully in our case.
+
+14
+00:01:51,100 --> 00:01:59,485
+We also verified the restored memories, sessions, skills and project
+folders. Copied credentials may still need a fresh sign in.
+
+15
+00:01:59,935 --> 00:02:06,095
+The old laptop continued working during setup, so the first export was no
+longer fully current.
+
+16
+00:02:06,545 --> 00:02:18,820
+For the final switch, we stopped the old gateway and disabled its startup.
+We backed up the SQLite database safely, checked integrity, and transferred
+the latest history, memories and scheduled tasks.
+
+17
+00:02:19,270 --> 00:02:28,340
+We preserved a recovery copy on the new laptop before restoring the final
+synchronized data. Then we started the original gateway command in tmux.
+
+18
+00:02:28,790 --> 00:02:37,985
+A Discord message confirmed the bot was replying from the new laptop. We
+restored one startup mechanism, restarted W S L, and tested the bot again.
+
+19
+00:02:38,435 --> 00:02:46,685
+The migration preserved the customized environment, including one hundred
+eighty six skills and one hundred ninety megabytes of session history.
+
+20
+00:02:47,135 --> 00:02:57,610
+The lesson is simple. Back up, test before switching, and synchronize again
+at cutover. Keep a secure recovery copy and test external integrations
+separately.
