@@ -16,6 +16,10 @@ Watch our 3-minute video explaining the complete migration process.
 
 The video demonstrates a real-world migration, including
 backup, restoration, testing and the final Discord switch.
+## Migration Resources
+
+- [Complete Step-by-Step Migration Guide](./migration-guide.md)
+- [Troubleshooting and Migration Checklist](./troubleshooting.md)
 ## Migration Objectives
 
 - Preserve Hermes memories and conversation history
